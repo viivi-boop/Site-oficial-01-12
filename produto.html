@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Doces e salgados — Loja Doce quarteto </title>
+  <meta name="description" content="Loja Doce quarteto confeitaria.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+   <script defer src="produto.js"></script>
+</head>
+<body>
+
+  
+
+  <header>
+    <div class="container top">
+      <div class="brand">
+        <div class="logo">D&S</div>
+        <div>
+          <h1>Pedacinho de afeto</h1>
+          <div style="color:var(--muted);font-size:17px;">Aquela vontade irresistível de um salgado bem recheado e claro, <br> a doçura que derrete na boca.</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="index.html" class="btn btn-ghost">Inicio</a>
+
+
+  <button id="abrirCarrinho" class="btn btn-ghost" style="height: 43px;">
+    Carrinho
+    <span id="contador">0</span>
+  </button>
+</nav>
+
+  <!-- Carrinho no topo -->
+  <div class="container top-cart">
+    
+  </div>
+</header>
+
+<!-- Caixa do Carrinho -->
+<div class="carrinho" id="carrinho">
+  <h2>Carrinho</h2>
+  <ul id="itensCarrinho"></ul>
+  <p>Total: R$ <span id="totalCarrinho">0,00</span></p>
+  <button class="botao-fechar" id="fecharCarrinho">Fechar</button>
+  <button class="botao-pagamento">Finalizar Pedido</button>
+</div>
+
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Doces & Salgados</h2>
+        <p>Escolha o seu sabor, veja detalhes e peça — simples, rápido e sem cadastro.</p>
+      
+      <section id="produtos" class="produto">
+      <h3>Produtos</h3>
+
+      <!-- 1 linha -->
+
+      
+      <div class="grid">
+         <article class="card">
+          <img src="./imagens/batata.png" alt="batata">
+          <h4>Batata com Cheddar e Bacon
+            <div class="sub">Média • serve 3 pessoas</div>
+          </h4>
+          <div class="price">R$ 29,90</div>
+          <p class="muted">Uma deliciosa porção de batata frita <br>
+            coberta com um molho irresistível de cheddar e bacon.
+          </p>
+          <div class="actions">
+
+            <button onclick="addCarrinho('Batata com Cheddar e Bacon', 29.90)">🛒 | Adicionar ao carrinho</button>
+      
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./imagens/bolo.png" alt="Bolo de Morango">
+          <h4>Bolo de Morango
+            <div class="sub">Média • serve 25 pessoas</div>
+          </h4>
+          <div class="price">R$ 89,99</div>
+          <p class="muted">Bolo de chocolate leve com camadas de creme de ninho e morango fresco,  raspas de chocolate e decorado com bis, ideal para festas pequenas.</p>
+          <div class="actions">
+
+             <button onclick="addCarrinho('Bolo de Morango', 89.90)"> 🛒 | Adicionar ao carrinho</button>
+         
+          </div>
+        </article>
+
+
+        <article class="card">
+          <img src="./imagens/uva.png" alt="surpresa de uva">
+          <h4>Surpresa de uva
+            <div class="sub">Grande • serve 15 pessoas</div>
+          </h4>
+          <div class="price">R$ 49,90</div>
+          <p class="muted">Combinação de uva,  com recheio de ninho e cobertura cremosa de chocolate.</p>
+          <div class="actions">
+
+           <button onclick="addCarrinho('Surpresa de Uva', 59.90)">🛒 | Adicionar ao carrinho</button>
+            
+          </div>
+        </article>
+      </div>
+
+      <br>
+
+      <!-- 2 linha -->
+      <div class="grid">
+         
+         <article class="card">
+          <img src="./imagens/bombom.png" alt="bombom">
+          <h4>Bombom no pote
+            <div class="sub">Pequena • serve 1 pessoa</div>
+          </h4>
+          <div class="price">R$ 12,90</div>
+          <p class="muted">Um  delicoso creme branco, <br>
+            com uvas no meio e com um delicioso chocolate  derretido por cima.
+          </p>
+          <div class="actions">
+
+            <button onclick="addCarrinho('Bombom no pote', 12.90)">🛒 | Adicionar ao carrinho</button>
+      
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./imagens/pizza.png" alt="pizza">
+          <h4>Pedaço de pizza
+            <div class="sub">Pequena • serve 1 pessoa</div>
+          </h4>
+          <div class="price">R$ 11,90</div>
+          <p class="muted">Pedaço de pizza individual, com borda alta e recheio generoso, ideal para uma refeição única.</p>
+          <div class="actions">
+
+             <button onclick="addCarrinho('Pedaço de pizza', 11.90)">🛒 | Adicionar ao carrinho</button>
+         
+          </div>
+        </article>
+
+
+        <article class="card">
+          <img src="./imagens/pet.png" alt="petit gateau">
+          <h4>Petit Gâteau
+            <div class="sub">Unidade • serve 1 pessoa</div>
+          </h4>
+          <div class="price">R$ 22,99</div>
+          <p class="muted">Bolo de chocolate quentinho com centro derretido, servido com sorvete cremoso.
+Uma explosão de sabores e texturas, finalizada com calda de chocolate e morangos frescos.</p>
+          <div class="actions">
+
+           <button onclick="addCarrinho('Petit Gâteau', 22.99)">🛒 | Adicionar ao carrinho</button>
+            
+          </div>
+        </article>
+
+      </div>
+
+      <br>
+      <!-- 3 linha -->
+      <div class="grid">
+         
+         <article class="card">
+          <img src="./imagens/mousse.png" alt="mousse">
+          <h4>Mousse de maracujá
+            <div class="sub">Unidade • serve 1 pessoa</div>
+          </h4>
+          <div class="price">R$ $4,99</div>
+          <p class="muted">Mousse de maracujá cremoso, servido em porções individuais e refrescantes.
+A doçura equilibrada com a acidez natural da fruta, finalizado com uma framboesa fresca para decorar.
+          </p>
+          <div class="actions">
+
+            <button onclick="addCarrinho('Mousse de maracujá', 4.99)">🛒 | Adicionar ao carrinho</button>
+      
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./imagens/churros.png" alt="churros">
+          <h4>Mini churros
+            <div class="sub">15 unidades • serve 1 pessoa</div>
+          </h4>
+          <div class="price">R$ 14,90</div>
+          <p class="muted">Pequenos no tamanho, gigantes no sabor e na crocância!
+          Perfeitos para compartilhar ou saborear sozinho, com o seu recheio favorito.</p>
+          <div class="actions">
+
+             <button onclick="addCarrinho('Mini churros', 14.90)">🛒 | Adicionar ao carrinho</button>
+         
+          </div>
+        </article>
+
+
+        <article class="card">
+          <img src="./imagens/torta.png" alt="torta">
+          <h4>Torta de frango
+            <div class="sub">Grande • serve 15 pessoas</div>
+          </h4>
+          <div class="price">R$ 69,90</div>
+          <p class="muted">Massa leve e crocante, com um recheio de frango cremoso e bem temperado.
+          Ideal para reuniões e eventos, serve até 15 pessoas com sabor caseiro e inigualável.</p>
+          <div class="actions">
+
+           <button onclick="addCarrinho('Torta de frango', 69.90)">🛒 | Adicionar ao carrinho</button>
+            
+          </div>
+        </article>
+
+      </div>
+
+      <br>
+      <!-- 4 linha -->
+      <div class="grid">
+         
+         <article class="card">
+          <img src="./imagens/felicidade.png" alt="mousse">
+          <h4>Copo da felicidade
+            <div class="sub">Unidade • serve 1 pessoa</div>
+          </h4>
+          <div class="price">R$ $15,99</div>
+          <p class="muted">O nome já diz tudo: pura felicidade em cada colherada.
+            Experimente essa delícia de cobertura de maracujá e chocolate intercalados, com granulado.
+          </p>
+          <div class="actions">
+
+            <button onclick="addCarrinho('Copo da felicidade', 15.99)">🛒 | Adicionar ao carrinho</button>
+      
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./imagens/misto.png" alt="Misto quente">
+          <h4>Misto Quente
+            <div class="sub">Unidade • serve 1 pessoa</div>
+          </h4>
+          <div class="price">R$ 8,90</div>
+          <p class="muted">Aquele sanduíche clássico e quentinho com seu recheio favorito.
+          Perfeito para um lanche rápido e delicioso, a qualquer hora do seu dia!</p>
+          <div class="actions">
+
+             <button onclick="addCarrinho('Misto Quente', 8.90)">🛒 | Adicionar ao carrinho</button>
+         
+          </div>
+        </article>
+
+
+        <article class="card">
+          <img src="./imagens/chocolate.png" alt="bolo de chocolate">
+          <h4>Bolo de chocolate
+            <div class="sub">Média • serve de 10 a 15 pessoas</div>
+          </h4>
+          <div class="price">R$ 45,90</div>
+          <p class="muted">Bolo de chocolate com cobertura cremosa e granulado de chocolate.
+           Tamanho médio, serve 10 a 15 pessoas, perfeito para um café em família!</p>
+          <div class="actions">
+
+           <button onclick"addCarrinho('Bolo de chocolate', 45.90)">🛒 | Adicionar ao carrinho</button>
+            
+          </div>
+        </article>
+
+      </div>
+      <br>
+
+       <!-- 5 linha -->
+      <div class="grid">
+         
+         <article class="card">
+          <img src="./imagens/coxinha.png" alt="coxinha">
+          <h4>Coxinha
+            <div class="sub">Unidade • serve 1 pessoa</div>
+          </h4>
+          <div class="price">R$ 6,99</div>
+          <p class="muted">Coxinha, o salgado favorito do Brasil!
+          Unidade perfeita para saciar sua fome.
+          Crocante por fora, recheada por dentro.
+          Sabor inconfundível em formato de gota.
+          </p>
+          <div class="actions">
+
+            <button onclick="addCarrinho('Coxinha', 6.99)">🛒 | Adicionar ao carrinho</button>
+      
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./imagens/acai.png" alt="acai">
+          <h4>Açai gourmet
+            <div class="sub">Unidade • serve 1 pessoa</div>
+          </h4>
+          <div class="price">R$ 29,99</div>
+          <p class="muted">Açaí, o toque aveludado  creme de Ninho e nutella, com morangos frescos, e complementos de acordo com seu gosto, seu dia merece essa dose de felicidade!</p>
+          <div class="actions">
+
+             <button onclick="addCarrinho('Açai gourmet', 29.99)">🛒 | Adicionar ao carrinho</button>
+         
+          </div>
+        </article>
+
+
+        <article class="card">
+          <img src="./imagens/kit.png" alt="kit festas">
+          <h4>Kit Festa
+            <div class="sub">Grande • serve de 15 a 20 pessoas</div>
+          </h4>
+          <div class="price">R$ 119,90</div>
+          <p class="muted">A festa dos seus sonhos está a um clique! <br>
+          Kit Festa: para reunir a galera e saborear momentos incríveis. <br>
+          Celebre sem preocupações</p>
+
+          <div class="actions">
+
+           <button onclick="addCarrinho('Kit festa', 119.99)">🛒 | Adicionar ao carrinho</button>
+            
+          </div>
+        </article>
+
+      </div>
+
+      <footer>
+       <div class="container">
+       <div class="footer-row">
+        <div>&copy; 2025 — Doces & Salgados  | Feito por VSNM </div>
+      </div>
+      </footer>
+
+        </body>
+        </html>
