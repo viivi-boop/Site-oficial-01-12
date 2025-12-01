@@ -356,7 +356,7 @@ footer {
 
 /* Caixa do carrinho */
 .carrinho {
-  position: relative;
+  position: fixed;
   right: 18px;
   top: 140px;
   width: 320px;
